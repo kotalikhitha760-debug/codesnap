@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+
+<title>CodeSnap</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📘 CodeSnap</h1>
+
+<p>Paste Code → Get Notes</p>
+
+<textarea
+id="code"
+placeholder="Paste code here..."
+></textarea>
+
+<button onclick="analyze()">
+Generate Notes
+</button>
+
+<div id="output"></div>
+
+<button
+id="download"
+onclick="downloadNotes()"
+>
+
+Download Notes
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
